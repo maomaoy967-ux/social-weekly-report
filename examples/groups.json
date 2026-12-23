@@ -1,0 +1,101 @@
+{
+  "groups": [
+    {
+      "id": "T01",
+      "label": "跨平台选题 01",
+      "items": {
+        "shipinhao": "wc-001",
+        "xiaohongshu": "xhs-001",
+        "douyin": "dy-001"
+      }
+    },
+    {
+      "id": "T02",
+      "label": "跨平台选题 02",
+      "items": {
+        "shipinhao": "wc-002",
+        "xiaohongshu": "xhs-002",
+        "douyin": "dy-002"
+      }
+    },
+    {
+      "id": "T03",
+      "label": "跨平台选题 03",
+      "items": {
+        "shipinhao": "wc-003",
+        "xiaohongshu": "xhs-003",
+        "douyin": "dy-003"
+      }
+    },
+    {
+      "id": "T04",
+      "label": "跨平台选题 04",
+      "items": {
+        "shipinhao": "wc-004",
+        "xiaohongshu": "xhs-004",
+        "douyin": "dy-004"
+      }
+    },
+    {
+      "id": "T05",
+      "label": "跨平台选题 05",
+      "items": {
+        "shipinhao": "wc-005",
+        "xiaohongshu": "xhs-005",
+        "douyin": "dy-005"
+      }
+    },
+    {
+      "id": "T06",
+      "label": "跨平台选题 06",
+      "items": {
+        "shipinhao": "wc-006",
+        "xiaohongshu": "xhs-006",
+        "douyin": "dy-006"
+      }
+    },
+    {
+      "id": "T07",
+      "label": "跨平台选题 07",
+      "items": {
+        "shipinhao": "wc-007",
+        "xiaohongshu": "xhs-007",
+        "douyin": "dy-007"
+      }
+    },
+    {
+      "id": "T08",
+      "label": "跨平台选题 08",
+      "items": {
+        "shipinhao": "wc-008",
+        "xiaohongshu": "xhs-008",
+        "douyin": "dy-008"
+      }
+    },
+    {
+      "id": "T09",
+      "label": "跨平台选题 09",
+      "items": {
+        "shipinhao": "wc-009",
+        "xiaohongshu": "xhs-009",
+        "douyin": "dy-009"
+      }
+    },
+    {
+      "id": "T10",
+      "label": "跨平台选题 10",
+      "items": {
+        "shipinhao": "wc-010",
+        "xiaohongshu": "xhs-010",
+        "douyin": "dy-010"
+      }
+    },
+    {
+      "id": "T11",
+      "label": "小红书单平台加更",
+      "items": {
+        "xiaohongshu": "xhs-011"
+      }
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "title": "三平台运营数据周报（合成演示数据）",
+  "operator": "示例运营",
+  "period": {
+    "label": "2026-11-30 至 2026-12-06",
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "viral_threshold": 10000,
+  "accounts": {
+    "shipinhao": {
+      "name": "示例视频号",
+      "url": ""
+    },
+    "xiaohongshu": {
+      "name": "示例小红书",
+      "url": "https://example.com/profile/xhs"
+    },
+    "douyin": {
+      "name": "示例抖音",
+      "url": "https://example.com/profile/dy"
+    }
+  },
+  "net_follows": {
+    "shipinhao": 3,
+    "xiaohongshu": 8,
+    "douyin": 6
+  },
+  "works": {
+    "shipinhao": [
+      {
+        "id": "wc-001",
+        "publish_time": "2026-11-30 10:30",
+        "title": "把 200 条作品核对一遍，我发现了 3 个口径坑",
+        "content": "播放、曝光、观看不是一回事，跨平台拼总数前先看口径。\n本期聚焦：把 200 条作品核对一遍，我发现了 3 个口径坑（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 1780,
+        "likes": 17,
+        "comments": 2,
+        "favorites": null,
+        "shares": 3,
+        "cover": "covers/shipinhao_001.jpg"
+      },
+      {
+        "id": "wc-002",
+        "publish_time": "2026-12-01 10:30",
+        "title": "用 Python 把周报重复排版自动化",
+        "content": "人工对 Excel 格式的时间省下来做选题复盘。\n本期聚焦：用 Python 把周报重复排版自动化（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 3150,
+        "likes": 22,
+        "comments": 3,
+        "favorites": null,
+        "shares": 4,
+        "cover": "covers/shipinhao_002.jpg"
+      },
+      {
+        "id": "wc-003",
+        "publish_time": "2026-12-02 10:30",
+        "title": "为什么 AI 生成的封面总有股模板味？",
+        "content": "统一边框、字号层级和留白，比多加装饰更高级。\n本期聚焦：为什么 AI 生成的封面总有股模板味？（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 4520,
+        "likes": 27,
+        "comments": 4,
+        "favorites": null,
+        "shares": 5,
+        "cover": "covers/shipinhao_003.jpg"
+      },
+      {
+        "id": "wc-004",
+        "publish_time": "2026-12-03 10:30",
+        "title": "用户评论里藏着下一周的选题库",
+        "content": "把高频追问整理成选题卡，更新不再靠灵感。\n本期聚焦：用户评论里藏着下一周的选题库（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 5890,
+        "likes": 31,
+        "comments": 5,
+        "favorites": null,
+        "shares": 6,
+        "cover": "covers/shipinhao_004.jpg"
+      },
+      {
+        "id": "wc-005",
+        "publish_time": "2026-12-04 10:30",
+        "title": "短视频开头第 2 秒的静音检查",
+        "content": "导出前先做音画同步校验，避免白字幕空等半秒。\n本期聚焦：短视频开头第 2 秒的静音检查（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 7260,
+        "likes": 36,
+        "comments": 6,
+        "favorites": null,
+        "shares": 7,
+        "cover": "covers/shipinhao_005.jpg"
+      },
+      {
+        "id": "wc-006",
+        "publish_time": "2026-12-05 10:30",
+        "title": "小号测试选题，大号沉淀人设",
+        "content": "不同账号承担不同实验任务，看数据先看目标。\n本期聚焦：小号测试选题，大号沉淀人设（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 8630,
+        "likes": 40,
+        "comments": 7,
+        "favorites": null,
+        "shares": 8,
+        "cover": "covers/shipinhao_006.jpg"
+      },
+      {
+        "id": "wc-007",
+        "publish_time": "2026-12-06 10:30",
+        "title": "给内容建一张「可追溯来源表」",
+        "content": "每个数字标清出处和截取时间，汇报时不慌。\n本期聚焦：给内容建一张「可追溯来源表」（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 10000,
+        "likes": 45,
+        "comments": 8,
+        "favorites": null,
+        "shares": 9,
+        "cover": "covers/shipinhao_007.jpg"
+      },
+      {
+        "id": "wc-008",
+        "publish_time": "2026-11-30 10:30",
+        "title": "复盘不是找借口：区分运气和可复用动作",
+        "content": "爆款要拆结构，不只看播放量总数。\n本期聚焦：复盘不是找借口：区分运气和可复用动作（视频号演示文案，数据纯属虚构）。",
+        "link": "",
+        "exposure": 11370,
+        "likes": 49,
+        "comments": 9,
+        "favorites": null,
+        "shares": 10,
+        "cover": "covers/shipinhao_008.jpg"
+      }
+    ],
+    "xiaohongshu": [
+      {
+        "id": "xhs-001",
+        "publish_time": "2026-11-30 10:30",
+        "title": "把 200 条作品核对一遍，我发现了 3 个口径坑",
+        "content": "播放、曝光、观看不是一回事，跨平台拼总数前先看口径。\n本期聚焦：把 200 条作品核对一遍，我发现了 3 个口径坑（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/1",
+        "exposure": 1780,
+        "likes": 17,
+        "comments": 2,
+        "favorites": 5,
+        "shares": 3,
+        "cover": "covers/xiaohongshu_001.jpg"
+      },
+      {
+        "id": "xhs-002",
+        "publish_time": "2026-12-01 10:30",
+        "title": "用 Python 把周报重复排版自动化",
+        "content": "人工对 Excel 格式的时间省下来做选题复盘。\n本期聚焦：用 Python 把周报重复排版自动化（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/2",
+        "exposure": 3150,
+        "likes": 22,
+        "comments": 3,
+        "favorites": 6,
+        "shares": 4,
+        "cover": "covers/xiaohongshu_002.jpg"
+      },
+      {
+        "id": "xhs-003",
+        "publish_time": "2026-12-02 10:30",
+        "title": "为什么 AI 生成的封面总有股模板味？",
+        "content": "统一边框、字号层级和留白，比多加装饰更高级。\n本期聚焦：为什么 AI 生成的封面总有股模板味？（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/3",
+        "exposure": 4520,
+        "likes": 27,
+        "comments": 4,
+        "favorites": 7,
+        "shares": 5,
+        "cover": "covers/xiaohongshu_003.jpg"
+      },
+      {
+        "id": "xhs-004",
+        "publish_time": "2026-12-03 10:30",
+        "title": "用户评论里藏着下一周的选题库",
+        "content": "把高频追问整理成选题卡，更新不再靠灵感。\n本期聚焦：用户评论里藏着下一周的选题库（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/4",
+        "exposure": 5890,
+        "likes": 31,
+        "comments": 5,
+        "favorites": 8,
+        "shares": 6,
+        "cover": "covers/xiaohongshu_004.jpg"
+      },
+      {
+        "id": "xhs-005",
+        "publish_time": "2026-12-04 10:30",
+        "title": "短视频开头第 2 秒的静音检查",
+        "content": "导出前先做音画同步校验，避免白字幕空等半秒。\n本期聚焦：短视频开头第 2 秒的静音检查（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/5",
+        "exposure": 7260,
+        "likes": 36,
+        "comments": 6,
+        "favorites": 9,
+        "shares": 7,
+        "cover": "covers/xiaohongshu_005.jpg"
+      },
+      {
+        "id": "xhs-006",
+        "publish_time": "2026-12-05 10:30",
+        "title": "小号测试选题，大号沉淀人设",
+        "content": "不同账号承担不同实验任务，看数据先看目标。\n本期聚焦：小号测试选题，大号沉淀人设（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/6",
+        "exposure": 8630,
+        "likes": 40,
+        "comments": 7,
+        "favorites": 10,
+        "shares": 8,
+        "cover": "covers/xiaohongshu_006.jpg"
+      },
+      {
+        "id": "xhs-007",
+        "publish_time": "2026-12-06 10:30",
+        "title": "给内容建一张「可追溯来源表」",
+        "content": "每个数字标清出处和截取时间，汇报时不慌。\n本期聚焦：给内容建一张「可追溯来源表」（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/7",
+        "exposure": 10000,
+        "likes": 45,
+        "comments": 8,
+        "favorites": 11,
+        "shares": 9,
+        "cover": "covers/xiaohongshu_007.jpg"
+      },
+      {
+        "id": "xhs-008",
+        "publish_time": "2026-11-30 10:30",
+        "title": "复盘不是找借口：区分运气和可复用动作",
+        "content": "爆款要拆结构，不只看播放量总数。\n本期聚焦：复盘不是找借口：区分运气和可复用动作（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/8",
+        "exposure": 11370,
+        "likes": 49,
+        "comments": 9,
+        "favorites": 12,
+        "shares": 10,
+        "cover": "covers/xiaohongshu_008.jpg"
+      },
+      {
+        "id": "xhs-009",
+        "publish_time": "2026-12-01 10:30",
+        "title": "年底整理作品集：先删掉这 4 类半成品",
+        "content": "宁可放 5 个闭环作品，也不要 20 个打不开的文件夹。\n本期聚焦：年底整理作品集：先删掉这 4 类半成品（小红书演示文案，数据纯属虚构）。",
+        "link": "https://example.com/xiaohongshu/post/9",
+        "exposure": 12740,
+        "likes": 54,
+        "comments": 10,
+        "favorites": 13,
+        "shares": 11,
+        "cover": "covers/xiaohongshu_009.jpg"
+      }
+    ],
+    "douyin": [
+      {
+        "id": "dy-001",
+        "publish_time": "2026-11-30 10:30",
+        "title": "把 200 条作品核对一遍，我发现了 3 个口径坑｜第 1 期",
+        "content": "播放、曝光、观看不是一回事，跨平台拼总数前先看口径。\n本期聚焦：把 200 条作品核对一遍，我发现了 3 个口径坑（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/1",
+        "exposure": 1780,
+        "likes": 17,
+        "comments": 2,
+        "favorites": 5,
+        "shares": 3,
+        "cover": "covers/douyin_001.jpg"
+      },
+      {
+        "id": "dy-002",
+        "publish_time": "2026-12-01 10:30",
+        "title": "用 Python 把周报重复排版自动化｜第 2 期",
+        "content": "人工对 Excel 格式的时间省下来做选题复盘。\n本期聚焦：用 Python 把周报重复排版自动化（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/2",
+        "exposure": 3150,
+        "likes": 22,
+        "comments": 3,
+        "favorites": 6,
+        "shares": 4,
+        "cover": "covers/douyin_002.jpg"
+      },
+      {
+        "id": "dy-003",
+        "publish_time": "2026-12-02 10:30",
+        "title": "为什么 AI 生成的封面总有股模板味？｜第 3 期",
+        "content": "统一边框、字号层级和留白，比多加装饰更高级。\n本期聚焦：为什么 AI 生成的封面总有股模板味？（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/3",
+        "exposure": 4520,
+        "likes": 27,
+        "comments": 4,
+        "favorites": 7,
+        "shares": 5,
+        "cover": "covers/douyin_003.jpg"
+      },
+      {
+        "id": "dy-004",
+        "publish_time": "2026-12-03 10:30",
+        "title": "用户评论里藏着下一周的选题库｜第 4 期",
+        "content": "把高频追问整理成选题卡，更新不再靠灵感。\n本期聚焦：用户评论里藏着下一周的选题库（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/4",
+        "exposure": 5890,
+        "likes": 31,
+        "comments": 5,
+        "favorites": 8,
+        "shares": 6,
+        "cover": "covers/douyin_004.jpg"
+      },
+      {
+        "id": "dy-005",
+        "publish_time": "2026-12-04 10:30",
+        "title": "短视频开头第 2 秒的静音检查｜第 5 期",
+        "content": "导出前先做音画同步校验，避免白字幕空等半秒。\n本期聚焦：短视频开头第 2 秒的静音检查（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/5",
+        "exposure": 7260,
+        "likes": 36,
+        "comments": 6,
+        "favorites": 9,
+        "shares": 7,
+        "cover": "covers/douyin_005.jpg"
+      },
+      {
+        "id": "dy-006",
+        "publish_time": "2026-12-05 10:30",
+        "title": "小号测试选题，大号沉淀人设｜第 6 期",
+        "content": "不同账号承担不同实验任务，看数据先看目标。\n本期聚焦：小号测试选题，大号沉淀人设（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/6",
+        "exposure": 8630,
+        "likes": 40,
+        "comments": 7,
+        "favorites": 10,
+        "shares": 8,
+        "cover": "covers/douyin_006.jpg"
+      },
+      {
+        "id": "dy-007",
+        "publish_time": "2026-12-06 10:30",
+        "title": "给内容建一张「可追溯来源表」｜第 7 期",
+        "content": "每个数字标清出处和截取时间，汇报时不慌。\n本期聚焦：给内容建一张「可追溯来源表」（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/7",
+        "exposure": 10000,
+        "likes": 45,
+        "comments": 8,
+        "favorites": 11,
+        "shares": 9,
+        "cover": "covers/douyin_007.jpg"
+      },
+      {
+        "id": "dy-008",
+        "publish_time": "2026-11-30 10:30",
+        "title": "复盘不是找借口：区分运气和可复用动作｜第 8 期",
+        "content": "爆款要拆结构，不只看播放量总数。\n本期聚焦：复盘不是找借口：区分运气和可复用动作（抖音演示文案，数据纯属虚构）。",
+        "link": "https://example.com/douyin/post/8",
+        "exposure": 11370,
+        "likes": 49,
+        "comments": 9,
+        "favorites": 12,
+        "shares": 10,
+        "cover": "covers/douyin_008.jpg"
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "platform": "小红书",
+      "publish_time": "2026-12-01 09:00",
+      "status": "仅自己可见",
+      "title": "内部草稿预览（合成示例）",
+      "reason": "私密测试稿，未公开，不纳入统计"
+    }
+  ]
+}
