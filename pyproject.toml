@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-weekly-report"
+version = "0.1.0"
+description = "Auditable cross-platform (WeChat Channels / Xiaohongshu / Douyin) weekly Excel report generator with explicit-ID grouping checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "openpyxl>=3.1",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+social-weekly-report = "social_weekly_report.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["social_weekly_report*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
